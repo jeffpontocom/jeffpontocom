@@ -18,7 +18,7 @@ Aplicativo gratuito para organização de ministérios de louvor, usado por igre
 **Baixe ou acesse:**
 
 [![Google Play](https://img.shields.io/badge/Google_Play-Android-3DDC84?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=dev.jrmelo.escala_louvor)
-[![App Store](https://img.shields.io/badge/App_Store-iOS-0D96F6?logo=appstore&logoColor=white)](https://apps.apple.com/us/app/escala-do-louvor/id6745983778)
+[![App Store](https://img.shields.io/badge/App_Store-iOS-0D96F6?logo=appstore&logoColor=white)](https://apps.apple.com/br/app/escala-do-louvor/id6745983778)
 [![Web](https://img.shields.io/badge/Versão_Web-Acessar-4285F4?logo=googlechrome&logoColor=white)](https://escala-louvor-public.web.app/)
 
 ## 🛠️ Tecnologias
